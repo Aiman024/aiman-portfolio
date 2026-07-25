@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Aiman Salahuddin — UI/UX Designer · Resume</title>
+<!--
+  PRINT-ONLY SOURCE for Aiman_Salahuddin_UIUX_CV.pdf
+  This file exists purely to generate the downloadable PDF.
+  It is NOT linked from the site — the on-screen resume lives in cv.html.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --ink:#14161B;          /* headings */
+    --ink-2:#33373F;        /* body copy — darker than screen for crisp print */
+    --muted:#6B6F7A;
+    --line:#E2DFD8;
+    --line-2:#EDEAE3;
+    --accent:#4A38D4;       /* slightly deeper for print contrast */
+    --accent-soft:#EDEAFF;
+    --good:#0E6B54;
+    --side:#F2F0EA;
+    --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    --serif:'Fraunces',Georgia,serif;
+  }
+  * { box-sizing:border-box; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  html,body { margin:0; padding:0; background:#fff; }
+  body { font-family:var(--sans); color:var(--ink-2); font-size:9.4pt; line-height:1.5; -webkit-font-smoothing:antialiased; }
+  a { color:inherit; text-decoration:none; }
+  h1,h2,h3 { margin:0; }
+
+  @page { size:A4; margin:0; }
+
+  .sheet {
+    width:210mm; height:297mm; position:relative; overflow:hidden;
+    display:grid; grid-template-columns:64mm 1fr; grid-template-rows:auto 1fr;
+  }
+  /* thin full-bleed accent bar for a designed edge */
+  .topbar { grid-column:1 / -1; height:4.5mm; background:var(--accent); }
+
+  /* ---------------- HEADER ---------------- */
+  .head {
+    grid-column:1 / -1; padding:9mm 13mm 7mm; border-bottom:1.6pt solid var(--ink);
+    display:flex; justify-content:space-between; align-items:flex-end; gap:10mm;
+  }
+  .name { font-family:var(--serif); font-weight:600; font-size:31pt; line-height:.95; letter-spacing:-.02em; color:var(--ink); }
+  .role { margin-top:2.6mm; font-size:9.4pt; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--accent); }
+
+  .contact { text-align:right; font-size:8.5pt; line-height:1.75; color:var(--ink-2); white-space:nowrap; }
+  .contact .r { display:flex; align-items:center; gap:2.2mm; justify-content:flex-end; }
+  .contact .r svg { width:3.4mm; height:3.4mm; color:var(--accent); flex:none; }
+  .contact .r span.lnk { color:var(--ink); font-weight:500; }
+
+  /* ---------------- SIDEBAR (full height) ---------------- */
+  .side { background:var(--side); border-right:1px solid var(--line); padding:7mm 7mm 8mm; }
+  .side .blk { margin-bottom:6mm; }
+  .side .blk:last-child { margin-bottom:0; }
+
+  h2.sec {
+    font-size:8.2pt; font-weight:700; letter-spacing:.15em; text-transform:uppercase; color:var(--accent);
+    margin:0 0 3mm; padding-bottom:1.4mm; border-bottom:1.2pt solid var(--accent-soft);
+  }
+  .skills { list-style:none; margin:0; padding:0; }
+  .skills li { font-size:8.8pt; color:var(--ink-2); padding:1.5mm 0; border-bottom:1px solid var(--line-2); }
+  .skills li:last-child { border-bottom:0; }
+  .tags { display:flex; flex-wrap:wrap; gap:1.6mm; }
+  .tags span { font-size:8pt; font-weight:500; color:var(--ink); background:#fff; border:1px solid var(--line); border-radius:1.4mm; padding:1.1mm 2.2mm; }
+  .edu-i { margin-bottom:3.4mm; }
+  .edu-i:last-child { margin-bottom:0; }
+  .edu-i .deg { font-size:8.9pt; font-weight:700; color:var(--ink); line-height:1.32; }
+  .edu-i .sch { font-size:8.4pt; color:var(--muted); margin-top:.4mm; }
+
+  /* ---------------- MAIN ---------------- */
+  .main { padding:7mm 13mm 6mm 8mm; display:flex; flex-direction:column; }
+  .main .grp { margin-bottom:5mm; }
+  .main .grp:last-child { margin-bottom:0; }
+  .profile { font-size:9.4pt; line-height:1.62; color:var(--ink-2); }
+  .profile b { color:var(--ink); font-weight:600; }
+
+  .proj { padding:0 0 3.2mm; margin-bottom:3.2mm; border-bottom:1px solid var(--line-2); }
+  .proj:last-child { border-bottom:0; margin-bottom:0; padding-bottom:0; }
+  .proj-h { display:flex; align-items:baseline; gap:2mm; flex-wrap:wrap; }
+  .proj-n { font-size:10.6pt; font-weight:700; color:var(--ink); letter-spacing:-.01em; }
+  .proj-d { font-size:8.7pt; color:var(--muted); }
+  .proj-m { font-size:8pt; color:var(--muted); margin:.8mm 0 1.4mm; font-weight:500; }
+  .proj-b { font-size:9pt; line-height:1.55; color:var(--ink-2); }
+  .proj-l { font-size:8.2pt; font-weight:600; color:var(--accent); margin-top:1.2mm; display:inline-block; }
+
+  .xp-h { display:flex; justify-content:space-between; align-items:baseline; gap:4mm; }
+  .xp-r { font-size:10.4pt; font-weight:700; color:var(--ink); }
+  .xp-c { color:var(--accent); font-weight:600; font-size:9.4pt; }
+  .xp-w { font-size:8.2pt; color:var(--muted); white-space:nowrap; flex:none; }
+  ul.bul { margin:1.8mm 0 0; padding-left:4.2mm; }
+  ul.bul li { font-size:8.9pt; line-height:1.52; color:var(--ink-2); margin-bottom:1.1mm; }
+  ul.bul li::marker { color:var(--accent); }
+
+  .foot { margin-top:auto; padding-top:3.4mm; border-top:1px solid var(--line-2); font-size:7.9pt; color:var(--muted); }
+  .foot b { color:var(--accent); font-weight:600; }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="topbar"></div>
+
+  <!-- HEADER -->
+  <header class="head">
+    <div>
+      <h1 class="name">Aiman Salahuddin</h1>
+      <div class="role">UI / UX Designer</div>
+    </div>
+    <div class="contact">
+      <div class="r"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg><span class="lnk">aiman97dd@gmail.com</span></div>
+      <div class="r"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>+92 311 0369856</span></div>
+      <div class="r"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Karachi, Pakistan</span></div>
+      <div class="r"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.3 8.65 21 11 21 14.1V21h-4v-6.1c0-1.45-.03-3.3-2-3.3-2 0-2.3 1.57-2.3 3.2V21H9z"/></svg><span class="lnk">linkedin.com/in/aiman-salahuddin-228714332</span></div>
+      <div class="r"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49v-1.7c-2.78.62-3.37-1.22-3.37-1.22-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.85.09-.66.35-1.12.63-1.38-2.22-.26-4.55-1.14-4.55-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.34 9.34 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2z"/></svg><span class="lnk">github.com/Aiman024</span></div>
+      <div class="r"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M2 12h20M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg><span class="lnk">aiman024.github.io/aiman-portfolio</span></div>
+    </div>
+  </header>
+
+  <!-- SIDEBAR -->
+  <aside class="side">
+    <div class="blk">
+      <h2 class="sec">Design &amp; UX</h2>
+      <ul class="skills">
+        <li>User Research &amp; Personas</li>
+        <li>Wireframing &amp; Prototyping</li>
+        <li>Design Systems</li>
+        <li>Interaction Design</li>
+        <li>Usability Testing</li>
+        <li>Information Architecture</li>
+        <li>Accessibility (WCAG)</li>
+        <li>Responsive / Mobile UI</li>
+      </ul>
+    </div>
+    <div class="blk">
+      <h2 class="sec">Tools</h2>
+      <div class="tags"><span>Figma</span><span>Adobe XD</span><span>Illustrator</span><span>Photoshop</span><span>Maze</span><span>Canva</span></div>
+    </div>
+    <div class="blk">
+      <h2 class="sec">Technical</h2>
+      <div class="tags"><span>HTML &amp; CSS</span><span>JavaScript</span><span>React.js</span><span>WordPress</span></div>
+    </div>
+    <div class="blk">
+      <h2 class="sec">Education</h2>
+      <div class="edu-i"><div class="deg">BSCS — Bachelor of Science in Computer Science</div><div class="sch">University of Karachi</div></div>
+      <div class="edu-i"><div class="deg">Pre-Engineering</div><div class="sch">Govt. Degree Girls College, Buffer Zone, Karachi</div></div>
+    </div>
+    <div class="blk">
+      <h2 class="sec">Languages</h2>
+      <div class="tags"><span>English</span><span>Urdu</span></div>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+    <div class="grp">
+      <h2 class="sec">Profile</h2>
+      <p class="profile">UI/UX designer with a <b>Computer Science background</b> and a strong eye for clean, user-centred interfaces. I take tangled flows — bookings, checkout, data-heavy dashboards — and make them feel obvious, working end-to-end from research through Figma prototypes to usability testing. Passionate about <b>accessibility</b> and design systems, with a build-aware eye for clean developer handoff. Seeking a UI/UX internship or junior role with a strong design team.</p>
+    </div>
+
+    <div class="grp">
+      <h2 class="sec">Selected Case Studies</h2>
+
+      <div class="proj">
+        <div class="proj-h"><span class="proj-n">Meridian</span><span class="proj-d">· Telehealth booking app (iOS)</span></div>
+        <div class="proj-m">End-to-end UX &amp; UI · Figma, Maze · Self-directed case study</div>
+        <div class="proj-b">Redesigned a 5-screen booking form into a calm 3-step flow with symptom-led triage and a persistent progress bar. In usability testing, people completed the booking more reliably and noticeably faster.</div>
+        <span class="proj-l">aiman024.github.io/aiman-portfolio#meridian</span>
+      </div>
+
+      <div class="proj">
+        <div class="proj-h"><span class="proj-n">Verdant</span><span class="proj-d">· Low-waste grocery app (mobile)</span></div>
+        <div class="proj-m">UX redesign &amp; UI · Figma, Maze · Checkout &amp; conversion</div>
+        <div class="proj-b">Rebuilt a leaky checkout with guest purchase, a transparent running total, and inline smart substitutions. Impact labels turned order completion into the moment users happily created an account.</div>
+        <span class="proj-l">aiman024.github.io/aiman-portfolio#verdant</span>
+      </div>
+
+      <div class="proj">
+        <div class="proj-h"><span class="proj-n">Vantage</span><span class="proj-d">· B2B SaaS analytics dashboard (web)</span></div>
+        <div class="proj-m">UX &amp; UI · Figma, OptimalSort · Information design</div>
+        <div class="proj-b">Restructured a cluttered dashboard around three hero KPIs with built-in comparisons, drag-to-customise widgets, and a WCAG-AA dark mode. New users found their key metrics far faster in testing.</div>
+        <span class="proj-l">aiman024.github.io/aiman-portfolio#vantage</span>
+      </div>
+    </div>
+
+    <div class="grp">
+      <h2 class="sec">Experience</h2>
+      <div class="xp-h">
+        <div><span class="xp-r">SEO Intern</span> <span class="xp-c">· Digit Creator</span></div>
+        <div class="xp-w">May 2023 – Jul 2023</div>
+      </div>
+      <ul class="bul">
+        <li>Analysed competitor sites and top-ranking content to map user intent — the research foundation I now apply to UX.</li>
+        <li>Produced optimised content and structured information hierarchy that made pages easier to scan and navigate.</li>
+        <li>Worked hands-on with Ahrefs &amp; Search Console, learning how real users search, phrase, and find information.</li>
+      </ul>
+    </div>
+
+    <div class="foot">Full case studies &amp; interactive portfolio → <b>aiman024.github.io/aiman-portfolio</b></div>
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aiman Salahuddin — UI/UX Designer · CV</title>
+<meta name="description" content="CV of Aiman Salahuddin, UI/UX Designer, Karachi, Pakistan." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --ink:#16171C; --ink-2:#3C3F48; --muted:#6A6E79; --line:#E6E3DC; --line-2:#EFEDE7;
+    --accent:#5847E4; --accent-tint:#EEEBFF; --good:#0F7A5F; --paper:#FFFFFF; --side:#F7F6F2;
+    --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    --serif:'Fraunces',Georgia,serif;
+  }
+  * { box-sizing:border-box; }
+  html,body { margin:0; }
+  body { background:#EDEBE5; color:var(--ink); font-family:var(--sans); font-size:13px; line-height:1.45; -webkit-font-smoothing:antialiased; }
+  a { color:var(--accent); text-decoration:none; }
+  h1,h2,h3 { margin:0; font-weight:600; }
+
+  /* Screen toolbar */
+  .toolbar { position:sticky; top:0; z-index:10; display:flex; justify-content:center; gap:10px; padding:16px; background:rgba(237,235,229,.88); backdrop-filter:blur(8px); }
+  .tbtn { display:inline-flex; align-items:center; gap:8px; font-family:var(--sans); font-size:14px; font-weight:600; cursor:pointer; padding:11px 18px; border-radius:999px; border:1px solid var(--line); background:#fff; color:var(--ink); transition:transform .2s, box-shadow .2s; }
+  .tbtn svg { width:16px; height:16px; }
+  .tbtn.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .tbtn:hover { transform:translateY(-1px); box-shadow:0 6px 18px rgba(0,0,0,.10); }
+  .hint { text-align:center; font-size:12.5px; color:var(--muted); padding:0 16px 10px; }
+
+  /* Page — A4 */
+  .page { width:210mm; margin:8px auto 40px; background:var(--paper); box-shadow:0 20px 60px rgba(0,0,0,.16); display:grid; grid-template-columns:62mm 1fr; }
+
+  /* Header spans both columns */
+  .cv-header { grid-column:1 / -1; padding:22px 26px 16px; border-bottom:2px solid var(--ink); display:flex; justify-content:space-between; align-items:flex-end; gap:20px; flex-wrap:wrap; }
+  .cv-name { font-family:var(--serif); font-weight:500; font-size:33px; line-height:1; letter-spacing:-0.02em; }
+  .cv-role { margin-top:7px; font-size:12.5px; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); }
+  .cv-links { text-align:right; font-size:11.5px; line-height:1.65; color:var(--ink-2); }
+  .cv-links .row { display:flex; align-items:center; gap:7px; justify-content:flex-end; }
+  .cv-links svg { width:12px; height:12px; color:var(--muted); flex:none; }
+
+  /* Sidebar */
+  .side { background:var(--side); padding:20px 18px; border-right:1px solid var(--line); }
+  .side .blk { margin-bottom:16px; }
+  .side .blk:last-child { margin-bottom:0; }
+  .side h2, .main h2 { font-size:11px; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:var(--accent); margin:0 0 9px; }
+  .skill-list { list-style:none; margin:0; padding:0; }
+  .skill-list li { font-size:12px; color:var(--ink-2); padding:4px 0; border-bottom:1px solid var(--line-2); }
+  .skill-list li:last-child { border-bottom:0; }
+  .tagset { display:flex; flex-wrap:wrap; gap:5px; }
+  .tagset span { font-size:11px; font-weight:500; color:var(--ink-2); background:#fff; border:1px solid var(--line); border-radius:6px; padding:3px 8px; }
+  .edu-item { margin-bottom:10px; }
+  .edu .deg { font-size:12.5px; font-weight:700; color:var(--ink); line-height:1.3; }
+  .edu .sch { font-size:11.5px; color:var(--ink-2); }
+
+  /* Main */
+  .main { padding:20px 26px 24px; }
+  .main .sec { margin-bottom:16px; }
+  .main .sec:last-child { margin-bottom:0; }
+  .summary { font-size:12.5px; color:var(--ink-2); line-height:1.55; }
+  .summary b { color:var(--ink); }
+  .proj { margin-bottom:11px; padding-bottom:11px; border-bottom:1px solid var(--line-2); }
+  .proj:last-child { border-bottom:0; margin-bottom:0; padding-bottom:0; }
+  .proj-top { display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+  .proj-name { font-size:14px; font-weight:700; color:var(--ink); }
+  .proj-name .dom { font-weight:500; color:var(--muted); font-size:12px; }
+  .proj-meta { font-size:11px; font-weight:500; color:var(--muted); margin:2px 0 5px; letter-spacing:.01em; }
+  .proj-metric { font-family:var(--serif); font-size:12.5px; color:var(--good); font-weight:600; white-space:nowrap; flex:none; }
+  .proj-desc { font-size:12px; color:var(--ink-2); margin:3px 0 4px; line-height:1.45; }
+  .proj-link { font-size:11px; font-weight:600; color:var(--accent); }
+  .xp-top { display:flex; justify-content:space-between; align-items:baseline; gap:10px; }
+  .xp-role { font-size:13.5px; font-weight:700; } .xp-co { color:var(--accent); font-weight:600; }
+  .xp-when { font-size:11.5px; color:var(--muted); white-space:nowrap; flex:none; }
+  .main ul.bul { margin:5px 0 0; padding-left:15px; }
+  .main ul.bul li { font-size:12px; color:var(--ink-2); margin-bottom:2px; line-height:1.45; }
+
+  @media (max-width:820px) {
+    .page { width:100%; grid-template-columns:1fr; box-shadow:none; }
+    .side { border-right:0; border-bottom:1px solid var(--line); }
+    .cv-header { flex-direction:column; align-items:flex-start; }
+    .cv-links, .cv-links .row { text-align:left; justify-content:flex-start; }
+  }
+
+  /* ---- PRINT: reliably one A4 page ---- */
+  @media print {
+    @page { size:A4; margin:9mm; }
+    html, body { background:#fff !important; font-size:12px; }
+    .toolbar, .hint { display:none !important; }
+    .page { width:auto !important; min-height:0 !important; height:auto !important; margin:0 !important; box-shadow:none !important; overflow:visible !important; grid-template-columns:57mm 1fr; }
+    .side { background:var(--side) !important; padding:15px 14px; }
+    .cv-header { padding:13px 20px 11px; }
+    .cv-name { font-size:29px; }
+    .cv-role { font-size:11.5px; margin-top:5px; }
+    .cv-links { font-size:10.5px; line-height:1.5; }
+    .main { padding:15px 20px 15px; }
+    .main .sec { margin-bottom:11px; }
+    .side .blk { margin-bottom:12px; }
+    .side h2, .main h2 { margin-bottom:7px; }
+    .skill-list li { padding:3px 0; }
+    .proj { margin-bottom:8px; padding-bottom:8px; }
+    .summary { line-height:1.5; }
+    .proj-desc, .main ul.bul li { line-height:1.42; }
+    * { -webkit-print-color-adjust:exact !important; print-color-adjust:exact !important; }
+    .proj, .edu-item, .xp-top, .side .blk { break-inside:avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="toolbar">
+  <a class="tbtn primary" href="Aiman_Salahuddin_UIUX_CV.pdf" download="Aiman_Salahuddin_UIUX_CV.pdf">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 11l4 4 4-4"/><path d="M4 19h16"/></svg>
+    Download PDF
+  </a>
+  <a class="tbtn" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Back to portfolio</a>
+</div>
+<div class="hint">One-page resume — click <b>Download PDF</b> to save the ready-made file.</div>
+
+<div class="page">
+  <!-- HEADER -->
+  <header class="cv-header">
+    <div>
+      <h1 class="cv-name">Aiman Salahuddin</h1>
+      <div class="cv-role">UI/UX Designer</div>
+    </div>
+    <div class="cv-links">
+      <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg> <a href="mailto:aiman97dd@gmail.com">aiman97dd@gmail.com</a></div>
+      <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> +92 311 0369856</div>
+      <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Karachi, Pakistan</div>
+      <div class="row"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.3 8.65 21 11 21 14.1V21h-4v-6.1c0-1.45-.03-3.3-2-3.3-2 0-2.3 1.57-2.3 3.2V21H9z"/></svg> <a href="https://www.linkedin.com/in/aiman-salahuddin-228714332/">linkedin.com/in/aiman-salahuddin-228714332</a></div>
+      <div class="row"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49v-1.7c-2.78.62-3.37-1.22-3.37-1.22-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.85.09-.66.35-1.12.63-1.38-2.22-.26-4.55-1.14-4.55-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.34 9.34 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2z"/></svg> <a href="https://github.com/Aiman024">github.com/Aiman024</a></div>
+      <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M2 12h20M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg> <a href="https://aiman024.github.io/aiman-portfolio/">aiman024.github.io/aiman-portfolio</a></div>
+    </div>
+  </header>
+
+  <!-- SIDEBAR -->
+  <aside class="side">
+    <div class="blk">
+      <h2>Design &amp; UX</h2>
+      <ul class="skill-list">
+        <li>User Research &amp; Personas</li>
+        <li>Wireframing &amp; Prototyping</li>
+        <li>Design Systems</li>
+        <li>Interaction Design</li>
+        <li>Usability Testing</li>
+        <li>Information Architecture</li>
+        <li>Accessibility (WCAG)</li>
+        <li>Responsive / Mobile UI</li>
+      </ul>
+    </div>
+    <div class="blk">
+      <h2>Tools</h2>
+      <div class="tagset"><span>Figma</span><span>Adobe XD</span><span>Illustrator</span><span>Photoshop</span><span>Maze</span><span>Canva</span></div>
+    </div>
+    <div class="blk">
+      <h2>Technical</h2>
+      <div class="tagset"><span>HTML &amp; CSS</span><span>JavaScript</span><span>React.js</span><span>WordPress</span></div>
+    </div>
+    <div class="blk edu">
+      <h2>Education</h2>
+      <div class="edu-item"><div class="deg">BSCS — Bachelor of Science in Computer Science</div><div class="sch">University of Karachi</div></div>
+      <div class="edu-item"><div class="deg">Pre-Engineering</div><div class="sch">Govt. Degree Girls College, Buffer Zone, Karachi</div></div>
+    </div>
+    <div class="blk">
+      <h2>Languages</h2>
+      <div class="tagset"><span>English</span><span>Urdu</span></div>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+    <div class="sec">
+      <h2>Profile</h2>
+      <p class="summary">UI/UX designer with a <b>Computer Science background</b> and a strong eye for clean, user-centred interfaces. I take tangled flows — bookings, checkout, data-heavy dashboards — and make them feel obvious, working end-to-end from research through Figma prototypes to usability testing. Passionate about <b>accessibility</b> and design systems, with a build-aware eye for clean developer handoff. Seeking a UI/UX internship or junior role with a strong design team.</p>
+    </div>
+
+    <div class="sec">
+      <h2>Selected Case Studies</h2>
+      <div class="proj">
+        <div class="proj-top"><div class="proj-name">Meridian <span class="dom">· Telehealth booking app (iOS)</span></div></div>
+        <div class="proj-meta">End-to-end UX &amp; UI · Figma, Maze · Self-directed case study</div>
+        <p class="proj-desc">Redesigned a 5-screen booking form into a calm 3-step flow with symptom-led triage and a persistent progress bar. In usability testing, people completed the booking more reliably and noticeably faster.</p>
+        <a class="proj-link" href="https://aiman024.github.io/aiman-portfolio/#meridian">View case study <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="proj">
+        <div class="proj-top"><div class="proj-name">Verdant <span class="dom">· Low-waste grocery app (mobile)</span></div></div>
+        <div class="proj-meta">UX redesign &amp; UI · Figma, Maze · Checkout &amp; conversion</div>
+        <p class="proj-desc">Rebuilt a leaky checkout with guest purchase, a transparent running total, and inline smart substitutions. Impact labels turned order completion into the moment users happily created an account.</p>
+        <a class="proj-link" href="https://aiman024.github.io/aiman-portfolio/#verdant">View case study <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="proj">
+        <div class="proj-top"><div class="proj-name">Vantage <span class="dom">· B2B SaaS analytics dashboard (web)</span></div></div>
+        <div class="proj-meta">UX &amp; UI · Figma, OptimalSort · Information design</div>
+        <p class="proj-desc">Restructured a cluttered dashboard around three hero KPIs with built-in comparisons, drag-to-customise widgets, and a WCAG-AA dark mode. New users found their key metrics far faster in testing.</p>
+        <a class="proj-link" href="https://aiman024.github.io/aiman-portfolio/#vantage">View case study <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+
+    <div class="sec">
+      <h2>Experience</h2>
+      <div class="xp-top"><div><span class="xp-role">SEO Intern</span> · <span class="xp-co">Digit Creator</span></div><div class="xp-when">May 2023 – Jul 2023</div></div>
+      <ul class="bul">
+        <li>Analysed competitor sites and top-ranking content to map user intent — the research foundation I now apply to UX.</li>
+        <li>Produced optimised content and structured information hierarchy that made pages easier to scan and navigate.</li>
+        <li>Worked hands-on with Ahrefs &amp; Search Console, learning how real users search, phrase, and find information.</li>
+      </ul>
+    </div>
+  </main>
+</div>
+</body>
+</html>
